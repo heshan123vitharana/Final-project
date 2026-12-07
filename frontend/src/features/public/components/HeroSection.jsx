@@ -126,7 +126,7 @@ const HeroSection = () => {
   // (Removed date/time formatting util – not needed locally)
 
   return (
-    <section className="relative h-[100svh] flex items-center overflow-hidden overscroll-none bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100">
+    <section className="relative h-[100svh] flex items-center overflow-hidden bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100">
   {/* Top bar removed (handled globally in Header) */}
       
       {/* Background Image Carousel */}
